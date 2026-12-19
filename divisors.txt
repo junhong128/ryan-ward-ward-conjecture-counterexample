@@ -1,0 +1,14 @@
+Two monic divisors of x^n - 1 in Z[x], specified by cyclotomic factors.
+Target statement: Conjecture 4.1, page 6 of
+https://arxiv.org/pdf/1009.5970v1#page=6
+
+The two divisors below arise from this computational search
+and do not appear in the cited paper.
+
+Start with E, the product of Phi_d for all d dividing n for which the
+number of prime factors of d is even. Include d = 1. A negative entry
+removes Phi_|entry| and a positive entry inserts it.
+
+n       prime factors     change   divisor
+13090   2 5 7 11 17       -55      E / Phi_55
+19635   3 5 7 11 17        +7      E * Phi_7

@@ -1,0 +1,14 @@
+# python 3.9.6 argv=['19635', 'even+7']
+n=19635 primes=[3, 5, 7, 11, 17] divisors=32: Phi_d degrees = phi(d), monic, and prod_(e|d) Phi_e(x0) = x0^d - 1 for all d | n at x0 = 2, 3, -2: OK (0.4s)
+P_odd: |set|=16 degree=10830 H_methodA=1763785243643966 H_methodB=1763785243643966 coefficient lists identical=True (1.4s)
+P_even: |set|=16 degree=8805 H_methodA=170620141881989835 H_methodB=170620141881989835 coefficient lists identical=True (1.6s)
+P_odd*Phi_1: |set|=17 degree=10831 H_methodA=380747614064844 H_methodB=380747614064844 coefficient lists identical=True (1.4s)
+P_even/Phi_1: |set|=15 degree=8804 H_methodA=94392981018673217 H_methodB=94392981018673217 coefficient lists identical=True (1.6s)
+S: |set|=17 degree=8811 H_methodA=179793508705359990 H_methodB=179793508705359990 coefficient lists identical=True (1.6s)
+   S = [1, 7, 15, 21, 33, 35, 51, 55, 77, 85, 119, 187, 1155, 1785, 2805, 3927, 6545]
+   exponents c_e of (x^e - 1): {1: 15, 3: -8, 5: -8, 7: -7, 11: -8, 15: 4, 17: -8, 21: 4, 33: 4, 35: 4, 51: 4, 55: 4, 77: 4, 85: 4, 105: -2, 119: 4, 165: -2, 187: 4, 231: -2, 255: -2, 357: -2, 385: -2, 561: -2, 595: -2, 935: -2, 1155: 1, 1309: -2, 1785: 1, 2805: 1, 3927: 1, 6545: 1}
+   a coefficient of maximal absolute value: index 3954, value 179793508705359990
+   f_S(1) = 0, f_S(-1) = -2
+COFACTOR: deg f_S + deg g = 8811 + 10824 = 19635 (n = 19635); f_S(2^K) * g(2^K) == 2^(K n) - 1 with K=121: True  => f_S divides x^n - 1: True (4.7s)
+RESULT n=19635: H(P_odd)=1763785243643966 H(P_even)=170620141881989835 H(f_S)=179793508705359990  =>  H(f_S) > max(H(P_odd), H(P_even)); methods agree: True
+VARIANTS: H(P_odd*Phi_1)=380747614064844 H(P_even/Phi_1)=94392981018673217; H(f_S) > all four products: True
